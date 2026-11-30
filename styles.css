@@ -149,7 +149,7 @@ a { color: inherit; cursor: url("assets/pointer.png") 16 16, pointer; }
   color:white 
 }
 .point-textL h2 { margin: 0 0 8px; font-size: 18px; font-weight: 400; width: 60ch; color: white }
-.point-textL p { margin: 0; font-size: 14px; line-height: 1.4;  width: 30ch; color: white; }
+.point-textL p { margin: 0; font-size: 14px; line-height: 1.4;  width: 60ch; color: white; }
 
 
 
