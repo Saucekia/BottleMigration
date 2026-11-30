@@ -90,7 +90,7 @@ a { color: inherit; cursor: url("assets/pointer.png") 16 16, pointer; }
 }
 .drawing {
   position: absolute;
-  width: 360px;
+  width: 340px;
   height: auto;
   max-width: none;
   transform: translate(-50%, -50%);  
@@ -98,7 +98,7 @@ a { color: inherit; cursor: url("assets/pointer.png") 16 16, pointer; }
 }
 .drawing2 {
   position: absolute;
-  width: 520px;
+  width: 500px;
   height: auto;
   max-width: none;
   transform: translate(-50%, -50%);  
@@ -107,7 +107,7 @@ a { color: inherit; cursor: url("assets/pointer.png") 16 16, pointer; }
 
 .drawing3 {
   position: absolute;
-  width: 410px;
+  width: 390px;
   height: auto;
   max-width: none;
   transform: translate(-50%, -50%);  
