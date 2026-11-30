@@ -42,7 +42,7 @@ a { color: inherit; cursor: url("assets/pointer.png") 16 16, pointer; }
 
 .title-svg { position: absolute; top: 16%; right: 15%; width: 70vw; z-index: 2; }
 .trash-scene { position: absolute; inset: 0; pointer-events: none; }
-.trash { position: absolute; height: auto; max-width: none;}
+.trash { position: absolute; height: auto; max-width: 40vw;}
 
 
 .trash-1 { width: 20vw; top: -8%; left: -6%; transform: rotate(-14deg); } /*sandwhich */
@@ -51,7 +51,7 @@ a { color: inherit; cursor: url("assets/pointer.png") 16 16, pointer; }
 .trash-4 { width: 28vw; top: 10%; right: -9%; transform: rotate(-9deg); } /*foil */
 .trash-5 { width: 20vw; bottom: 20%; left: 21%; transform: rotate(-20deg); } /*reciept*/
 .trash-6 { width: 15vw; bottom: -20%; right: 14%; transform: rotate(10deg); } /*girl idk */
-.next-link { position: absolute; bottom: 60%; right: 40%; z-index: 3; font-size: 13px; letter-spacing: .08em; text-decoration: none; }
+/* .next-link { bottom: 60%; right: 40%; z-index: 3; font-size: 13px; letter-spacing: .08em; text-decoration: none; } */
 
 
 .map-stage {
@@ -142,6 +142,14 @@ a { color: inherit; cursor: url("assets/pointer.png") 16 16, pointer; }
 .point-text3 p { margin: 0; font-size: 14px; line-height: 1.4;  width: 30ch; }
 
 
+.point-textL {
+  position: absolute;
+  left: -220px; 
+  top: -500px;
+  color:white 
+}
+.point-textL h2 { margin: 0 0 8px; font-size: 18px; font-weight: 400; width: 60ch; color: white }
+.point-textL p { margin: 0; font-size: 14px; line-height: 1.4;  width: 30ch; color: white; }
 
 
 
