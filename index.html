@@ -1,101 +1,123 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>A Bottle Through Battersea</title>
-  <h1 class = "hdr" >A Bottle Through Battersea</h1>
-  <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: Arial, sans-serif; overflow-x: hidden; background-color: rgb(236, 233, 225); }
-
-    /* bottle position and format stuff */
-    .bottle {
-      position: fixed;
-      top: 50%;
-      left: 30%;
-      transform: translate(-50%, -50%);
-      width: 40vw;
-      height: 90vh;
-      object-fit: contain;
-      z-index: 2;
-      pointer-events: none;
-    }
-
-    .hdr{
-    min-height: 100vh;
-      margin-left: 57%;
-      padding: 20vh 6vw 10vh 0;
-      font-size: 80px;
-
-    }
-    
-    .trash-scene {
-      position: relative;
-      height: 100vh;
-      z-index: 3; /* in front of the bottle */
-      pointer-events: none;
-
-      /* adjust blend */
-      mix-blend-mode: multiply;
-    opacity: 0.85;
-    }
-    .trash { position: absolute; height: auto; }
-
-    /* initial trash pos */
-    .trash-1 { width: 40vw; top: -30%; left: -7%; transform: rotate(-14deg); }
-    .trash-2 { width: 50vw; top:  4%; right: 0%; transform: rotate(13deg); }
-    .trash-3 { width: 34vw; top: 34%; left:  10%; transform: rotate(19deg); }
-    .trash-4 { width: 50vw; top: 36%; right: -9%; transform: rotate(-9deg); }
-    .trash-5 { width: 27vw; top: 80%; left: 5%; transform: rotate(-20deg); }
-    .trash-6 { width: 28vw; top: 65%; right: 8%; transform: rotate(10deg); }
-
-    /* content stuff */
-    .content { position: relative; z-index: 1; }
-    .section {
-      min-height: 100vh;
-      margin-left: 57%;
-      padding: 20vh 6vw 10vh 0;
-    }
-    .section h2 { margin-top: 0; }
-    .section p { line-height: 1.6; }
-
-    /* Only the basic adjustment needed for narrow screens. */
-    @media (max-width: 700px) {
-      .bottle { left: 50%; top: 28%; width: 55vw; height: 45vh; }
-      .trash { width: 48vw; }
-      .section { margin-left: 0; padding: 60vh 8vw 10vh; }
-    }
-  </style>
+  <title>Map Project</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <!-- fixed -->
-  <img class="bottle" src="BottleImages/bottle_3.png" alt="Bottle">
+ 
+  <div class="scroller" id="scroller" tabindex="0" aria-label="Horizontal project website">
 
-  <!-- Initial Trash -->
-  <div class="trash-scene" aria-hidden="true">
-    <img class="trash trash-1" src="assets/trash_1.png" alt="">
-    <img class="trash trash-2" src="assets/trash_2.png" alt="">
-    <img class="trash trash-3" src="assets/trash_3.png" alt="">
-    <img class="trash trash-4" src="assets/trash_4.png" alt="">
-    <img class="trash trash-5" src="assets/trash_5.png" alt="">
-    <img class="trash trash-6" src="assets/trash_6.png" alt="">
+
+    <header class="intro">
+
+           <img class="title-svg" src="assets/AHA.svg" alt="AHA">
+
+      <div class="trash-scene" aria-hidden="true">
+        <img class="trash trash-1" src="assets/trash_1.png" alt="">
+        <img class="trash trash-2" src="assets/trash_2.png" alt="">
+        <img class="trash trash-3" src="assets/trash_3.png" alt="">
+        <img class="trash trash-4" src="assets/trash_4.png" alt="">
+        <img class="trash trash-5" src="assets/trash_5.png" alt="">
+        <img class="trash trash-6" src="assets/trash_6.png" alt="">
+      </div>
+      <a class="next-link" href="#map">Scroll →</a>
+    </header>
+
+ 
+    <section class="map-stage" id="map" aria-label="Illustrated map with project points">
+      <img class="map-art" src="assets/thames.svg" alt="Illustrated project map">
+
+   
+  
+<article class="map-point" style="--x: 16.5%; --y: 31%;" >
+  <img class="drawing" src="assets/drawing1.png" alt="" style="transform:rotate(270deg);">
+  <div class="point-text">
+    <h2>The Same Bridge, Twice</h2>
+    <p>
+      
+      I drifted past Battersea Bridge. When the 
+      tide came in, the current turned and the 
+      bridge came back into view. When the tide 
+      went out, I began drifting downstream again.</p>
   </div>
+</article>
 
-  <!-- Template -->
-  <main class="content">
-    <section class="section">
-      <h2>Section 01</h2>
-      <p>SECTION</p>
+<article class="map-point" style="--x: 52%; --y: 40%;" >
+  <div class="point-text">
+    <h2>Some Bottles Stay</h2>
+    <p>
+      Near Rainham, I saw a few empty bottles 
+      caught in the reeds. As the tide went out, 
+      they stayed on the shore while I was still 
+      afloat. The mudflats gradually emerged, 
+      and a dunlin began probing the mud for food.
+    
+    </p>
+  </div>
+</article>
+
+
+
+
+<article class="map-point" style="--x: 0%; --y: 42%;">
+  <div class="point-text">
+    <h2>Before the River...</h2>
+    <p>After lunch, I was left on the riverbank 
+      near RCA Battersea, still half-full. A gust knocked 
+      over an empty bottle beside a bin, and it rolled along 
+      the kerb to a drain grate. When it rained, runoff pushed 
+      it past the grate and down a slope into the Thames. 
+      I stayed at the water’s edge until the rising 
+      tide lifted me off the bank. Then I was in the river too.
+    </p>
+  </div>
+</article>
+
+
+<article class="map-point" style="--x: 32.2%; --y: 42%;">
+  <img class="drawing2" src="assets/drawing2.png" alt="">
+  <div class="point-text2">
+    <h2>Fragments Return</h2>
+    <p>
+      When the water reached the shore again, I brushed past an 
+      old bottle caught int he reeds. Its side had cracked.
+      A small piece floated past me while the rest of the bottle
+      stayed where it was.
+      
+
+    </p>
+  </div>
+</article>
+
+
+<article class="map-point" style="--x: 69%; --y: 62%;">
+  <img class="drawing3" src="assets/drawing3.png" alt="">
+  <div class="point-text3">
+    <h2>Into the North Sea</h2>
+
+
+    <p>I kept drifting. The Thames Estuary widened, 
+      and the shores drew farther away. The current 
+      carried me out of the estuary and into the North Sea. 
+      Later, my cap came loose. Seawater rushed in, and air 
+      bubbled out through the opening. I slowly sank below 
+      the surface.But look, the cap is still floating on 
+      the water.</p>
+  </div>
+</article>
     </section>
-    <section class="section">
-      <h2>Section 02</h2>
-      <p>SECTION</p>
-    </section>
-    <section class="section">
-      <h2>Section 03</h2>
-      <p>SECTION</p>
-    </section>
-  </main>
+
+  <!--
+    <footer class="ending">
+      <p>END OF MAP</p>
+      <small>idk.</small>
+    </footer>
+  -->
+  </div>
 </body>
 </html>

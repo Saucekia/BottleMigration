@@ -1,0 +1,186 @@
+
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+body {
+  font-family: Arial, sans-serif;
+  color: #161616;
+  background: #f7f7f4;
+  cursor: url("assets/pointer.png") 40 100, auto;
+}
+a { color: inherit; cursor: url("assets/pointer.png") 16 16, pointer; }
+
+
+.scroller {
+  display: flex;
+  width: 100vw;
+  height: 100vh;  
+  height: 100dvh;  
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+}
+.scroller:focus { outline: none; }
+.scroller:focus-visible { outline: 2px solid #777; outline-offset: -3px; }
+
+
+.intro {
+  position: relative;
+  flex: 0 0 100vw;
+  height: 100%;
+  overflow: hidden;
+}
+.title {
+  position: absolute;
+  z-index: 2;
+  top: 8%;
+  right: 7%;
+  margin: 0;
+  font-size: clamp(56px, 11vw, 180px);
+  font-weight: 400;
+  letter-spacing: -.065em;
+}
+
+.title-svg { position: absolute; top: 16%; right: 15%; width: 70vw; z-index: 2; }
+.trash-scene { position: absolute; inset: 0; pointer-events: none; }
+.trash { position: absolute; height: auto; max-width: none;}
+
+
+.trash-1 { width: 34vw; top: -8%; left: -6%; transform: rotate(-14deg); } /*sandwhich */
+.trash-2 { width: 50vw; top: 3%; right: -4%; transform: rotate(13deg); }  /*lemssip */
+.trash-3 { width: 40vw; top: 60%; left: 3%; transform: rotate(19deg); } /*envelope */
+.trash-4 { width: 33vw; top: 10%; right: -9%; transform: rotate(-9deg); } /*foil */
+.trash-5 { width: 26vw; bottom: 20%; left: 21%; transform: rotate(-20deg); } /*reciept*/
+.trash-6 { width: 27vw; bottom: -20%; right: 14%; transform: rotate(10deg); } /*girl idk */
+.next-link { position: absolute; bottom: 60%; right: 40%; z-index: 3; font-size: 13px; letter-spacing: .08em; text-decoration: none; }
+
+
+.map-stage {
+  --map-ratio: 16800 / 4000;
+
+  position: relative;
+  flex: 0 0 auto;
+
+  /* Resize the entire map and its coordinate system */
+  height: 150vh;
+  aspect-ratio: var(--map-ratio);
+
+  /* Reposition the entire composition */
+  transform: translateY(-20vh);
+  margin-left: -5vw;
+
+  overflow: visible;
+}
+
+.map-art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  pointer-events: none;
+}
+
+
+.map-point {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 0;
+  height: 0;
+  z-index: 1;
+}
+.drawing {
+  position: absolute;
+  width: 360px;
+  height: auto;
+  max-width: none;
+  transform: translate(-50%, -50%);  
+  pointer-events: none;
+}
+.drawing2 {
+  position: absolute;
+  width: 520px;
+  height: auto;
+  max-width: none;
+  transform: translate(-50%, -50%);  
+  pointer-events: none;
+}
+
+.drawing3 {
+  position: absolute;
+  width: 410px;
+  height: auto;
+  max-width: none;
+  transform: translate(-50%, -50%);  
+  pointer-events: none;
+}
+.point-text {
+  position: absolute;
+  left: 95px; 
+  top: -12px;
+
+}
+.point-text h2 { margin: 0 0 8px; font-size: 18px; font-weight: 400; width: 60ch; }
+.point-text p { margin: 0; font-size: 14px; line-height: 1.4;  width: 40ch; }
+
+
+
+.point-text2 {
+  position: absolute;
+  left: 120px; 
+  top: 5px;
+}
+.point-text2 h2 { margin: 0 0 8px; font-size: 18px; font-weight: 400; width: 60ch; }
+.point-text2 p { margin: 0; font-size: 14px; line-height: 1.4;  width: 20ch; }
+
+
+.point-text3 {
+  position: absolute;
+  left: -220px; 
+  top: -500px;
+}
+.point-text3 h2 { margin: 0 0 8px; font-size: 18px; font-weight: 400; width: 60ch; }
+.point-text3 p { margin: 0; font-size: 14px; line-height: 1.4;  width: 30ch; }
+
+
+
+
+.ending {
+  flex: 0 0 75vw;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 10vw;
+}
+.ending p { font-size: 32px; margin: 0 0 10px; }
+
+
+  .trash { width: 55vw; }
+  .title { top: 11%; right: 8%; }
+  .point-text { left: 62px; width: 145px; }
+  .point-text h2 { font-size: 20px; }
+  .point-text p { font-size: 12px; }
+  /* .drawing { width: 400px; } */
+
+ 
+
+   /*
+
+    .map-point {
+    outline: 2px solid red;
+  }
+  
+  .map-point::before {
+    content: "+";
+    position: absolute;
+    color: red;
+    /* font-size: 24px; 
+    transform: translate(-50%, -50%);
+  }
+  /*
+
+  .lol{
+    font-size: 20px;
+
+  }
+*/
