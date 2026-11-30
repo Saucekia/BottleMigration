@@ -115,8 +115,8 @@ a { color: inherit; cursor: url("assets/pointer.png") 16 16, pointer; }
 }
 .point-text {
   position: absolute;
-  left: 95px; 
-  top: -12px;
+  left: 65px; 
+  top: -20px;
 
 }
 .point-text h2 { margin: 0 0 8px; font-size: 18px; font-weight: 400; width: 60ch; }
