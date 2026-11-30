@@ -45,12 +45,12 @@ a { color: inherit; cursor: url("assets/pointer.png") 16 16, pointer; }
 .trash { position: absolute; height: auto; max-width: none;}
 
 
-.trash-1 { width: 34vw; top: -8%; left: -6%; transform: rotate(-14deg); } /*sandwhich */
-.trash-2 { width: 50vw; top: 3%; right: -4%; transform: rotate(13deg); }  /*lemssip */
-.trash-3 { width: 40vw; top: 60%; left: 3%; transform: rotate(19deg); } /*envelope */
-.trash-4 { width: 33vw; top: 10%; right: -9%; transform: rotate(-9deg); } /*foil */
-.trash-5 { width: 26vw; bottom: 20%; left: 21%; transform: rotate(-20deg); } /*reciept*/
-.trash-6 { width: 27vw; bottom: -20%; right: 14%; transform: rotate(10deg); } /*girl idk */
+.trash-1 { width: 20vw; top: -8%; left: -6%; transform: rotate(-14deg); } /*sandwhich */
+.trash-2 { width: 30vw; top: 3%; right: -4%; transform: rotate(13deg); }  /*lemssip */
+.trash-3 { width: 20vw; top: 60%; left: 3%; transform: rotate(19deg); } /*envelope */
+.trash-4 { width: 28vw; top: 10%; right: -9%; transform: rotate(-9deg); } /*foil */
+.trash-5 { width: 20vw; bottom: 20%; left: 21%; transform: rotate(-20deg); } /*reciept*/
+.trash-6 { width: 15vw; bottom: -20%; right: 14%; transform: rotate(10deg); } /*girl idk */
 .next-link { position: absolute; bottom: 60%; right: 40%; z-index: 3; font-size: 13px; letter-spacing: .08em; text-decoration: none; }
 
 
@@ -90,7 +90,7 @@ a { color: inherit; cursor: url("assets/pointer.png") 16 16, pointer; }
 }
 .drawing {
   position: absolute;
-  width: 250px;
+  width: 360px;
   height: auto;
   max-width: none;
   transform: translate(-50%, -50%);  
@@ -98,7 +98,7 @@ a { color: inherit; cursor: url("assets/pointer.png") 16 16, pointer; }
 }
 .drawing2 {
   position: absolute;
-  width: 380px;
+  width: 490px;
   height: auto;
   max-width: none;
   transform: translate(-50%, -50%);  
@@ -107,7 +107,7 @@ a { color: inherit; cursor: url("assets/pointer.png") 16 16, pointer; }
 
 .drawing3 {
   position: absolute;
-  width: 360px;
+  width: 440px;
   height: auto;
   max-width: none;
   transform: translate(-50%, -50%);  
@@ -142,6 +142,17 @@ a { color: inherit; cursor: url("assets/pointer.png") 16 16, pointer; }
 .point-text3 p { margin: 0; font-size: 14px; line-height: 1.4;  width: 30ch; }
 
 
+
+
+
+.point-textLOL {
+  position: absolute;
+  left: 250px; 
+  top: -30px;
+
+}
+.point-textLOL h2 { margin: 0 0 8px; font-size: 18px; font-weight: 400; width: 60ch; }
+.point-textLOL p { margin: 0; font-size: 14px; line-height: 1.4;  width: 40ch; }
 
 
 .ending {
